@@ -1,6 +1,6 @@
 # TenantLoom AI
 
-TenantLoom AI is a small governed AI platform I am building on Google Cloud. It gives teams in an organization access to Gemini and Model Garden models without giving up isolation, cost visibility, or change control. A platform team owns the guardrails: the model catalog, organization policies, the prod service perimeter, and the delivery gates. A team onboards by opening a pull request with a short request file, and a Terraform tenant module turns it into a ready-to-use slice of the platform: access for the team's groups, service accounts, a delivery pipeline, a dataset bucket, a budget, and a dashboard.
+TenantLoom AI is a governed multi-tenant AI platform I am building on Google Cloud. It gives teams in an organization access to Gemini and Model Garden models without giving up isolation, cost visibility, or change control. A platform team owns the guardrails: the model catalog, organization policies, the prod service perimeter, and the delivery gates. A team onboards by opening a pull request with a short request file, and a Terraform tenant module turns it into a ready-to-use slice of the platform: access for the team's groups, service accounts, a delivery pipeline, a dataset bucket, a budget, and a dashboard.
 
 I use it to show how an organization can offer models to several teams in a few shared projects, with every release evaluated, attested, and rolled out as a canary before it serves prod traffic. The full design is in [architecture.md](architecture.md).
 
@@ -14,7 +14,7 @@ I use it to show how an organization can offer models to several teams in a few 
 | Tenant module and delivery: starter template, Cloud Deploy pipeline, gates, attestation, canary, rollback | Planned |
 | Second team, operations, and documentation | Planned |
 
-Platform behavior I still need to confirm in the lab is listed under [Lab checks](architecture.md#15-lab-checks), and the reasoning behind the design is in [docs/adr](docs/adr/).
+Open lab checks are listed under [Lab checks](architecture.md#15-lab-checks), and the reasoning behind the design is in [docs/adr](docs/adr/).
 
 ## How it fits together
 
